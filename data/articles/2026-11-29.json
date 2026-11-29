@@ -1,0 +1,248 @@
+{
+  "date": "2026-11-29",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-50676723",
+      "source": "hackernews",
+      "titleEn": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "domain": "consumerrights.wiki",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50676390",
+      "source": "hackernews",
+      "titleEn": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "domain": "xinyadu.github.io",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50678901",
+      "source": "hackernews",
+      "titleEn": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50676672",
+      "source": "hackernews",
+      "titleEn": "Farewell",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50674452",
+      "source": "hackernews",
+      "titleEn": "Moratorium",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "domain": "www-cs-faculty.stanford.edu",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50674218",
+      "source": "hackernews",
+      "titleEn": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "url": "https://unkernel.dev",
+      "domain": "unkernel.dev",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50637220",
+      "source": "hackernews",
+      "titleEn": "The matrix multiplication exponent is nine fourths [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50627783",
+      "source": "hackernews",
+      "titleEn": "GTA 6 Running on Windows",
+      "url": "https://twitter.com/raul_bs3/status/2125213756238291075",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50622638",
+      "source": "hackernews",
+      "titleEn": "GTA 6 Recomp (Leonida) banned from GitHub while lead dev was in school",
+      "url": "https://github.com/ItsNotRexed/Leonida/issues",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50624497",
+      "source": "hackernews",
+      "titleEn": "2035 came early",
+      "url": "https://fzakaria.com/2026/11/23/2035-came-early",
+      "domain": "fzakaria.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50633922",
+      "source": "hackernews",
+      "titleEn": "Ternary Bonsai 2.5 27B",
+      "url": "https://prismml.com/news/bonsai-2-5-27b",
+      "domain": "prismml.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50627340",
+      "source": "hackernews",
+      "titleEn": "LLM agents work for their parent companies, not for you",
+      "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
+      "domain": "michaelharley.net",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50627836",
+      "source": "hackernews",
+      "titleEn": "Anthropic breaks below $83 IPO price",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
+      "domain": "bloomberg.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50619103",
+      "source": "hackernews",
+      "titleEn": "GPUI is getting its own repository",
+      "url": "https://github.com/zed-industries/gpui",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50625384",
+      "source": "hackernews",
+      "titleEn": "Quad9 pulled their DNS service from France",
+      "url": "https://quad9.net/news/blog/quad9-service-deactivation-in-france/",
+      "domain": "quad9.net",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50682659",
+      "source": "hackernews",
+      "titleEn": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "domain": "github.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50681616",
+      "source": "hackernews",
+      "postType": "show",
+      "titleEn": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "domain": "tinysfo.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50682381",
+      "source": "hackernews",
+      "titleEn": "The importance of understanding what the fuck is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "domain": "blog.jsbarretto.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50681509",
+      "source": "hackernews",
+      "titleEn": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "domain": "emailfa.st",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50679708",
+      "source": "hackernews",
+      "titleEn": "Computer Disease (2020)",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "domain": "blog.adafruit.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50680175",
+      "source": "hackernews",
+      "titleEn": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "domain": "earthquake.usgs.gov",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50676752",
+      "source": "hackernews",
+      "titleEn": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "domain": "malspark.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50637487",
+      "source": "hackernews",
+      "titleEn": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+      "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+      "domain": "sega-dreamcast-info.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50676199",
+      "source": "hackernews",
+      "titleEn": "Diablo II",
+      "url": "https://www.filfre.net/2026/11/diablo-ii/",
+      "domain": "filfre.net",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50678273",
+      "source": "hackernews",
+      "titleEn": "Physics Breakthrough Simulator",
+      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "domain": "pages.ethanmdavidson.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50677861",
+      "source": "hackernews",
+      "titleEn": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "domain": "github.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50677091",
+      "source": "hackernews",
+      "postType": "show",
+      "titleEn": "Show HN: Luciole Mono – terminal font designed for legibility",
+      "url": "https://scriptor-pro.github.io/luciole-mono/",
+      "domain": "scriptor-pro.github.io",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50666724",
+      "source": "hackernews",
+      "titleEn": "Paolo Soleri built a utopian eco-city in the Arizona desert",
+      "url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
+      "domain": "worldofinteriors.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50672992",
+      "source": "hackernews",
+      "titleEn": "Civet: TypeScript superset that favors more types and less typing",
+      "url": "https://github.com/DanielXMoore/Civet",
+      "domain": "github.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50680085",
+      "source": "hackernews",
+      "titleEn": "The race is not inevitable",
+      "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
+      "domain": "ryo.lu",
+      "reaction": 4
+    }
+  ]
+}
