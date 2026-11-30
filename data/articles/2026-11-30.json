@@ -1,0 +1,247 @@
+{
+  "date": "2026-11-30",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-50690685",
+      "source": "hackernews",
+      "titleEn": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "domain": "jannis.io",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50686688",
+      "source": "hackernews",
+      "titleEn": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50684400",
+      "source": "hackernews",
+      "titleEn": "Attention Kmart shoppers – music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "domain": "attentionshoppers.net",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50644817",
+      "source": "hackernews",
+      "titleEn": "1Password Security Incident",
+      "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+      "domain": "1password.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50639698",
+      "source": "hackernews",
+      "titleEn": "Smart people who give a shit use tools",
+      "url": "https://www.iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools",
+      "domain": "iankduncan.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50647673",
+      "source": "hackernews",
+      "titleEn": "The New York Times warns photographers not to update Photoshop over AI features",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+      "domain": "theverge.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50638032",
+      "source": "hackernews",
+      "titleEn": "Button Sounds – collection of professionally-recorded button clicks and presses",
+      "url": "https://buttons.joshwcomeau.com/",
+      "domain": "buttons.joshwcomeau.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50648050",
+      "source": "hackernews",
+      "titleEn": "Much shorter version of GRH Lean verification from Anthropic",
+      "url": "https://github.com/lsernau/grh-lean",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50642086",
+      "source": "hackernews",
+      "titleEn": "Google releases Cogentic papers on integer factorization, discrete logs and more",
+      "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50686093",
+      "source": "hackernews",
+      "titleEn": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "domain": "science.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50643129",
+      "source": "hackernews",
+      "titleEn": "A few questions for the guy who went snorkeling in a Home Depot retention pond",
+      "url": "https://www.vox.com/down-to-earth/511999/home-depot-retention-pond-snorkel-joseph-ricketts",
+      "domain": "vox.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50647181",
+      "source": "hackernews",
+      "titleEn": "Slow Ubuntu security response times",
+      "url": "https://www.openwall.com/lists/oss-security/2026/11/25/9",
+      "domain": "openwall.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50646108",
+      "source": "hackernews",
+      "titleEn": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
+      "url": "https://scottaaronson.blog/?p=10379",
+      "domain": "scottaaronson.blog",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50637686",
+      "source": "hackernews",
+      "titleEn": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
+      "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
+      "domain": "lesswrong.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50641171",
+      "source": "hackernews",
+      "titleEn": "Windows Loudness Equalization, reverse-engineered and ported to PipeWire",
+      "url": "https://github.com/xoxorwr/pw-loudness-eq",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50687973",
+      "source": "hackernews",
+      "titleEn": "Google account banned due to Gemini usage?",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50649864",
+      "source": "hackernews",
+      "titleEn": "Tell HN: Lots of Ask HNs again",
+      "url": "https://news.ycombinator.com/item?id=50649864",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50637890",
+      "source": "hackernews",
+      "titleEn": "Bypassing iOS Safari's 60 FPS Limit to Build Web Applications That Feel Native",
+      "url": "https://rida.dev/blog/bypassing-ios-safari-60-fps-limit",
+      "domain": "rida.dev",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50643065",
+      "source": "hackernews",
+      "titleEn": "Rumors swirling that labs might have cracked Factoring in P",
+      "url": "https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/",
+      "domain": "reddit.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50630809",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
+      "url": "https://news.ycombinator.com/item?id=50630809",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50637874",
+      "source": "hackernews",
+      "titleEn": "I've been drinking wine in my kitchen",
+      "url": "https://scottaaronson.blog/?p=10362",
+      "domain": "scottaaronson.blog",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50693649",
+      "source": "hackernews",
+      "titleEn": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "domain": "joshuawolk.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50693569",
+      "source": "hackernews",
+      "titleEn": "Post-Quantum Encryption Adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "domain": "radar.cloudflare.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50691466",
+      "source": "hackernews",
+      "titleEn": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "domain": "twitter.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50689816",
+      "source": "hackernews",
+      "titleEn": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "domain": "bencane.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50693315",
+      "source": "hackernews",
+      "titleEn": "Banned from Google?",
+      "url": "https://bannedfromgoogle.com/",
+      "domain": "bannedfromgoogle.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50689903",
+      "source": "hackernews",
+      "titleEn": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "domain": "arxiv.org",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50690043",
+      "source": "hackernews",
+      "titleEn": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "domain": "expressvpn.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50690267",
+      "source": "hackernews",
+      "titleEn": "Microplastics in household dust",
+      "url": "https://idw-online.de/en/news881452",
+      "domain": "idw-online.de",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50690404",
+      "source": "hackernews",
+      "titleEn": "Underrated reasons to be thankful VI",
+      "url": "https://dynomight.net/thanks-6/",
+      "domain": "dynomight.net",
+      "reaction": 4
+    }
+  ]
+}
