@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-01",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-50707834",
+      "source": "hackernews",
+      "titleEn": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "domain": "cirg.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50707866",
+      "source": "hackernews",
+      "titleEn": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "domain": "mediaplaynews.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50705136",
+      "source": "hackernews",
+      "titleEn": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "domain": "crowdgpt.net",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50699609",
+      "source": "hackernews",
+      "titleEn": "We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "domain": "darioamodei.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50704063",
+      "source": "hackernews",
+      "titleEn": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "domain": "openai.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50698903",
+      "source": "hackernews",
+      "titleEn": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50704546",
+      "source": "hackernews",
+      "titleEn": "Philip Emanuel Weidmann has died",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+      "domain": "reddit.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50703799",
+      "source": "hackernews",
+      "titleEn": "A 5090 has more transistors than existed on the planet in 1972",
+      "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+      "domain": "piyh.github.io",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50701252",
+      "source": "hackernews",
+      "titleEn": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50699217",
+      "source": "hackernews",
+      "titleEn": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
+      "domain": "weights-as-code.pages.dev",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50698834",
+      "source": "hackernews",
+      "titleEn": "Roc version 0.1.0, eight years in the making",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "domain": "rtfeldman.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50695539",
+      "source": "hackernews",
+      "titleEn": "Sudoku's Hidden Rule",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "domain": "cyrusjavan.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50693617",
+      "source": "hackernews",
+      "titleEn": "Self-hosted software development factory",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "domain": "kudmitry.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50698797",
+      "source": "hackernews",
+      "titleEn": "People report Claude sabotages any ML-related projects/tasks",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "domain": "reddit.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50687538",
+      "source": "hackernews",
+      "titleEn": "Your family should have a shared two-factor authentication code",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "domain": "shkspr.mobi",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50694304",
+      "source": "hackernews",
+      "titleEn": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "domain": "videocardz.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50693701",
+      "source": "hackernews",
+      "titleEn": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "domain": "health.clevelandclinic.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50680841",
+      "source": "hackernews",
+      "titleEn": "\"This message has been on the screen for almost two hours now.\"",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "domain": "unsung.aresluna.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50660180",
+      "source": "hackernews",
+      "titleEn": "AI made self-hosting fun again",
+      "url": "https://janlukas.blog/posts/ai-self-hosting",
+      "domain": "janlukas.blog",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50700582",
+      "source": "hackernews",
+      "titleEn": "Jensen Huang's Return Is a Disgrace to the Tech Industry",
+      "url": "https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/",
+      "domain": "nelson.cloud",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50697631",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+      "url": "https://news.ycombinator.com/item?id=50697631",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50657530",
+      "source": "hackernews",
+      "titleEn": "YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays",
+      "url": "https://github.com/antonpictures/youtube-punisher",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50659841",
+      "source": "hackernews",
+      "titleEn": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
+      "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/",
+      "domain": "worksinprogress.co",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50653667",
+      "source": "hackernews",
+      "titleEn": "Intel One Mono font (2023)",
+      "url": "https://github.com/intel/intel-one-mono",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50657645",
+      "source": "hackernews",
+      "titleEn": "CTO of 'RansomwareHelp' indicted for wire fraud",
+      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+      "domain": "krebsonsecurity.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50653477",
+      "source": "hackernews",
+      "titleEn": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+      "domain": "techstackups.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50654289",
+      "source": "hackernews",
+      "titleEn": "Nextcloud Office Desktop app",
+      "url": "https://nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app/",
+      "domain": "nextcloud.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50655664",
+      "source": "hackernews",
+      "titleEn": "Tell HN: Happy Thanksgiving",
+      "url": "https://news.ycombinator.com/item?id=50655664",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50651117",
+      "source": "hackernews",
+      "titleEn": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
+      "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50659640",
+      "source": "hackernews",
+      "titleEn": "Company Culture = Slack Emoji ÷ √Headcount",
+      "url": "https://lia.mg/posts/measuring-company-culture-with-slack-emoji/",
+      "domain": "lia.mg",
+      "reaction": 5
+    }
+  ]
+}
