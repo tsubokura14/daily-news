@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-03",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-50730738",
+      "source": "hackernews",
+      "titleEn": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "domain": "nsa.gov",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50728302",
+      "source": "hackernews",
+      "titleEn": "Don't Trust People Who Talk Like This",
+      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "domain": "honest-broker.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50718402",
+      "source": "hackernews",
+      "titleEn": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "domain": "aboutamazon.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50724017",
+      "source": "hackernews",
+      "titleEn": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "domain": "simonwillison.net",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50698717",
+      "source": "hackernews",
+      "titleEn": "Advent of Code 2026",
+      "url": "https://adventofcode.com/",
+      "domain": "adventofcode.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50717444",
+      "source": "hackernews",
+      "titleEn": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "domain": "astral.sh",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50716305",
+      "source": "hackernews",
+      "titleEn": "Cryptopocalypse",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "domain": "argmin.net",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50729515",
+      "source": "hackernews",
+      "titleEn": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "domain": "eugenrochko.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50715275",
+      "source": "hackernews",
+      "titleEn": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "url": "https://hugo0.com/micromorts",
+      "domain": "hugo0.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50717029",
+      "source": "hackernews",
+      "titleEn": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "domain": "requesty.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50713342",
+      "source": "hackernews",
+      "titleEn": "Goals don't work. Rely on your values",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "domain": "adam.ci",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50722317",
+      "source": "hackernews",
+      "titleEn": "Warren Buffett has died",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "domain": "cnbc.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50723511",
+      "source": "hackernews",
+      "titleEn": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+      "domain": "shubs.io",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50712143",
+      "source": "hackernews",
+      "titleEn": "C++ needs to catch up",
+      "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "domain": "vinniefalco.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50717648",
+      "source": "hackernews",
+      "titleEn": "Michael Caine has died",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "domain": "deadline.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50720975",
+      "source": "hackernews",
+      "titleEn": "GTA 6 and the weaponization of copyright",
+      "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+      "domain": "blog.dera.page",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50716345",
+      "source": "hackernews",
+      "titleEn": "Anthropic suspended us in the busiest week of the year",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "domain": "weli.dev",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50712373",
+      "source": "hackernews",
+      "titleEn": "Bob's Company",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "domain": "lucumr.pocoo.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50714812",
+      "source": "hackernews",
+      "titleEn": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+      "domain": "husseinsaleh.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50712416",
+      "source": "hackernews",
+      "titleEn": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "domain": "hetzner.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50706614",
+      "source": "hackernews",
+      "titleEn": "Usb2shell: Root on Linux from a USB Plug-In",
+      "url": "https://usb2shell.com/",
+      "domain": "usb2shell.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50706635",
+      "source": "hackernews",
+      "titleEn": "Writing a paper is no longer a signal",
+      "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+      "domain": "lemire.me",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50676723",
+      "source": "hackernews",
+      "titleEn": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "domain": "consumerrights.wiki",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50681616",
+      "source": "hackernews",
+      "postType": "show",
+      "titleEn": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "domain": "tinysfo.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50699176",
+      "source": "hackernews",
+      "titleEn": "AI is now smarter than me",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "domain": "geohot.github.io",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50676390",
+      "source": "hackernews",
+      "titleEn": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "domain": "xinyadu.github.io",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50611576",
+      "source": "hackernews",
+      "titleEn": "Nvidia Reinstates Jensen Huang as CEO",
+      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+      "domain": "cnbc.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50674452",
+      "source": "hackernews",
+      "titleEn": "Moratorium",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "domain": "www-cs-faculty.stanford.edu",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50668145",
+      "source": "hackernews",
+      "titleEn": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+      "domain": "infohawk.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50672565",
+      "source": "hackernews",
+      "titleEn": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "domain": "research.google",
+      "reaction": 5
+    }
+  ]
+}
