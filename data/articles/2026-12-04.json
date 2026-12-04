@@ -3,17 +3,17 @@
   "status": "no-ai",
   "articles": [
     {
-      "id": "hn-50749376",
+      "id": "hn-50754860",
       "source": "hackernews",
-      "titleEn": "Prelude 9B open European model",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "domain": "openeurollm.eu",
+      "titleEn": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "domain": "drawsolve.com",
       "reaction": 5
     },
     {
       "id": "hn-50748168",
       "source": "hackernews",
-      "titleEn": "How Far Behind Are Open-Weight Models?",
+      "titleEn": "How far behind are open-weight models?",
       "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
       "domain": "sebastianraschka.com",
       "reaction": 5
@@ -27,6 +27,14 @@
       "reaction": 5
     },
     {
+      "id": "hn-50755448",
+      "source": "hackernews",
+      "titleEn": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "domain": "huggingface.co",
+      "reaction": 5
+    },
+    {
       "id": "hn-50744609",
       "source": "hackernews",
       "titleEn": "Cloudflare will be fully post-quantum in 2027",
@@ -35,11 +43,51 @@
       "reaction": 5
     },
     {
-      "id": "hn-50744748",
+      "id": "hn-50747624",
       "source": "hackernews",
-      "titleEn": "I wish we’d stop talking about how we’re going to cure cancer",
-      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
-      "domain": "science.org",
+      "titleEn": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50748433",
+      "source": "hackernews",
+      "titleEn": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50749376",
+      "source": "hackernews",
+      "titleEn": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "domain": "openeurollm.eu",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50752861",
+      "source": "hackernews",
+      "titleEn": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "domain": "wojciechkulik.pl",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50753804",
+      "source": "hackernews",
+      "titleEn": "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "domain": "politico.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50751083",
+      "source": "hackernews",
+      "titleEn": "NixOS 26.11",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "domain": "nixos.org",
       "reaction": 5
     },
     {
@@ -59,6 +107,14 @@
       "reaction": 5
     },
     {
+      "id": "hn-50744748",
+      "source": "hackernews",
+      "titleEn": "I wish we’d stop talking about how we’re going to cure cancer",
+      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+      "domain": "science.org",
+      "reaction": 5
+    },
+    {
       "id": "hn-50734452",
       "source": "hackernews",
       "titleEn": "What to Make of the NSA Advisory",
@@ -67,27 +123,11 @@
       "reaction": 5
     },
     {
-      "id": "hn-50742477",
+      "id": "hn-50747415",
       "source": "hackernews",
-      "titleEn": "A fictional, and simplified, account of an AI-enabled attack",
-      "url": "https://ai-killchain.airwars.org",
-      "domain": "ai-killchain.airwars.org",
-      "reaction": 5
-    },
-    {
-      "id": "hn-50740554",
-      "source": "hackernews",
-      "titleEn": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-      "domain": "openai.com",
-      "reaction": 5
-    },
-    {
-      "id": "hn-50735572",
-      "source": "hackernews",
-      "titleEn": "Anthropic and OpenAI should release their secret internal models",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "domain": "dwarkesh.com",
+      "titleEn": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
+      "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+      "domain": "community.adobe.com",
       "reaction": 5
     },
     {
@@ -99,11 +139,11 @@
       "reaction": 5
     },
     {
-      "id": "hn-50732864",
+      "id": "hn-50735572",
       "source": "hackernews",
-      "titleEn": "The end of freelance web development",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-      "domain": "marcarea.com",
+      "titleEn": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "domain": "dwarkesh.com",
       "reaction": 5
     },
     {
@@ -115,19 +155,19 @@
       "reaction": 5
     },
     {
-      "id": "hn-50736864",
+      "id": "hn-50732864",
       "source": "hackernews",
-      "titleEn": "After a year of tinkering, my factory is finally running smoothly",
-      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
-      "domain": "twitter.com",
+      "titleEn": "The end of freelance web development",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "domain": "marcarea.com",
       "reaction": 5
     },
     {
-      "id": "hn-50719276",
+      "id": "hn-50740554",
       "source": "hackernews",
-      "titleEn": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
-      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
-      "domain": "jalopnik.com",
+      "titleEn": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "domain": "openai.com",
       "reaction": 5
     },
     {
@@ -147,11 +187,43 @@
       "reaction": 5
     },
     {
-      "id": "hn-50745275",
+      "id": "hn-50719276",
       "source": "hackernews",
-      "titleEn": "Workers' share of economic pie has slid to less than 50%",
-      "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
-      "domain": "wsj.com",
+      "titleEn": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+      "domain": "jalopnik.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50736864",
+      "source": "hackernews",
+      "titleEn": "After a year of tinkering, my factory is finally running smoothly",
+      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50742477",
+      "source": "hackernews",
+      "titleEn": "A fictional, and simplified, account of an AI-enabled attack",
+      "url": "https://ai-killchain.airwars.org",
+      "domain": "ai-killchain.airwars.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50733083",
+      "source": "hackernews",
+      "titleEn": "Laravel Go",
+      "url": "https://github.com/laravel/go",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50732263",
+      "source": "hackernews",
+      "titleEn": "Apple honors Warren Buffett on their homepage",
+      "url": "https://www.apple.com",
+      "domain": "apple.com",
       "reaction": 5
     },
     {
@@ -163,83 +235,11 @@
       "reaction": 5
     },
     {
-      "id": "hn-50690685",
+      "id": "hn-50709211",
       "source": "hackernews",
-      "titleEn": "Why I can't sell you a €1 email inbox",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-      "domain": "jannis.io",
-      "reaction": 5
-    },
-    {
-      "id": "hn-50689816",
-      "source": "hackernews",
-      "titleEn": "If you want failover to work well, use it often",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "domain": "bencane.com",
-      "reaction": 5
-    },
-    {
-      "id": "hn-50686688",
-      "source": "hackernews",
-      "titleEn": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "domain": "github.com",
-      "reaction": 5
-    },
-    {
-      "id": "hn-50693649",
-      "source": "hackernews",
-      "titleEn": "Claude and I found a dwarf planet candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "domain": "joshuawolk.com",
-      "reaction": 5
-    },
-    {
-      "id": "hn-50693569",
-      "source": "hackernews",
-      "titleEn": "Post-quantum encryption adoption",
-      "url": "https://radar.cloudflare.com/post-quantum",
-      "domain": "radar.cloudflare.com",
-      "reaction": 5
-    },
-    {
-      "id": "hn-50684400",
-      "source": "hackernews",
-      "titleEn": "Attention Kmart shoppers – music played over the store PA",
-      "url": "https://www.attentionshoppers.net/",
-      "domain": "attentionshoppers.net",
-      "reaction": 5
-    },
-    {
-      "id": "hn-50644817",
-      "source": "hackernews",
-      "titleEn": "1Password Security Incident",
-      "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
-      "domain": "1password.com",
-      "reaction": 5
-    },
-    {
-      "id": "hn-50639698",
-      "source": "hackernews",
-      "titleEn": "Smart people who give a shit use tools",
-      "url": "https://www.iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools",
-      "domain": "iankduncan.com",
-      "reaction": 5
-    },
-    {
-      "id": "hn-50674218",
-      "source": "hackernews",
-      "titleEn": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "url": "https://unkernel.dev",
-      "domain": "unkernel.dev",
-      "reaction": 5
-    },
-    {
-      "id": "hn-50614249",
-      "source": "hackernews",
-      "titleEn": "Ladybird is now in alpha",
-      "url": "https://ladybird.org/posts/alpha/",
-      "domain": "ladybird.org",
+      "titleEn": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "domain": "health.clevelandclinic.org",
       "reaction": 5
     }
   ]
