@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-08",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-50800677",
+      "source": "hackernews",
+      "titleEn": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "domain": "openwall.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50798828",
+      "source": "hackernews",
+      "titleEn": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50797973",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50797510",
+      "source": "hackernews",
+      "titleEn": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "domain": "fig.blue",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50796504",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50797321",
+      "source": "hackernews",
+      "titleEn": "Small acts of kindness matter more than you think (2023)",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "domain": "vox.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50793983",
+      "source": "hackernews",
+      "titleEn": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "domain": "teamviewer.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50793627",
+      "source": "hackernews",
+      "titleEn": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "domain": "jakobmaier.at",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50794287",
+      "source": "hackernews",
+      "titleEn": "Tesla and SpaceX end talks over merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "domain": "ft.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50792816",
+      "source": "hackernews",
+      "titleEn": "So all software is free as in money now?",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "domain": "matduggan.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50794739",
+      "source": "hackernews",
+      "titleEn": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "url": "https://www.int08h.com/post/p-256-obituary/",
+      "domain": "int08h.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50795676",
+      "source": "hackernews",
+      "titleEn": "Materia-UI: A Final Fantasy VII UI component library",
+      "url": "https://www.materia-ui.com/",
+      "domain": "materia-ui.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50795410",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "url": "https://news.ycombinator.com/item?id=50795410",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50790089",
+      "source": "hackernews",
+      "titleEn": "Anonymous Lean proof of resolution of singularities",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "domain": "math.ias.edu",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50781892",
+      "source": "hackernews",
+      "titleEn": "Intel confirms hyper-threading flaw across multiple CPU generations",
+      "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+      "domain": "techpowerup.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50790663",
+      "source": "hackernews",
+      "titleEn": "FreeCAD 26.3 released, moving to three releases a year",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50753954",
+      "source": "hackernews",
+      "titleEn": "Electronic hardware design rules",
+      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "domain": "predictabledesigns.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50790743",
+      "source": "hackernews",
+      "titleEn": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "domain": "chetaslua.github.io",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50748168",
+      "source": "hackernews",
+      "titleEn": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "domain": "sebastianraschka.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50744609",
+      "source": "hackernews",
+      "titleEn": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "domain": "blog.cloudflare.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50749139",
+      "source": "hackernews",
+      "titleEn": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "domain": "superlogical.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50755448",
+      "source": "hackernews",
+      "titleEn": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "domain": "huggingface.co",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50727922",
+      "source": "hackernews",
+      "titleEn": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "domain": "zmievsa.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50736464",
+      "source": "hackernews",
+      "titleEn": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "domain": "lists.zx2c4.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50734452",
+      "source": "hackernews",
+      "titleEn": "What to Make of the NSA Advisory",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "domain": "words.filippo.io",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50754860",
+      "source": "hackernews",
+      "titleEn": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "domain": "drawsolve.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50747624",
+      "source": "hackernews",
+      "titleEn": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50730556",
+      "source": "hackernews",
+      "titleEn": "Nvidia partners with SpaceX to launch datacenters into space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "domain": "nextplatform.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50721809",
+      "source": "hackernews",
+      "titleEn": "The Moat Is Sinking",
+      "url": "https://sharamp.com/personal/moat/",
+      "domain": "sharamp.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50735572",
+      "source": "hackernews",
+      "titleEn": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "domain": "dwarkesh.com",
+      "reaction": 5
+    }
+  ]
+}
