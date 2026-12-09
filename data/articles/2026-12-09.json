@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-09",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-50810966",
+      "source": "hackernews",
+      "titleEn": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "domain": "blog.google",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50809071",
+      "source": "hackernews",
+      "titleEn": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "domain": "lesswrong.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50806994",
+      "source": "hackernews",
+      "titleEn": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "domain": "blog.klabbet.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50808749",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50814491",
+      "source": "hackernews",
+      "titleEn": "After the Lead Detonation in Iowa",
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "domain": "science.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50807594",
+      "source": "hackernews",
+      "titleEn": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "domain": "discuss.hashicorp.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50810882",
+      "source": "hackernews",
+      "titleEn": "The EU is sneaking Chat Control through the backdoor",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "domain": "thomasfazi.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50805617",
+      "source": "hackernews",
+      "titleEn": "Tell HN: Ten years ago I asked HN for help",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50802204",
+      "source": "hackernews",
+      "titleEn": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50803268",
+      "source": "hackernews",
+      "titleEn": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "domain": "techcrunch.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50799160",
+      "source": "hackernews",
+      "postType": "show",
+      "titleEn": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "url": "https://defyallchallenges.com/",
+      "domain": "defyallchallenges.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50812001",
+      "source": "hackernews",
+      "titleEn": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "domain": "ibtimes.co.uk",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50757517",
+      "source": "hackernews",
+      "titleEn": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "domain": "noemamag.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50780836",
+      "source": "hackernews",
+      "titleEn": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "domain": "microsoft.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50762585",
+      "source": "hackernews",
+      "titleEn": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "domain": "an.dywa.ng",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50768834",
+      "source": "hackernews",
+      "titleEn": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "domain": "echo.ls",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50762368",
+      "source": "hackernews",
+      "titleEn": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "url": "https://cleanyour.tv",
+      "domain": "cleanyour.tv",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50759957",
+      "source": "hackernews",
+      "titleEn": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "domain": "melurna.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50764235",
+      "source": "hackernews",
+      "titleEn": "Into which trinitarian heresy hath ye fallen?",
+      "url": "https://blesswrong.com",
+      "domain": "blesswrong.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50756729",
+      "source": "hackernews",
+      "titleEn": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "domain": "blog.google",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50760520",
+      "source": "hackernews",
+      "titleEn": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "domain": "reddit.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50757548",
+      "source": "hackernews",
+      "titleEn": "Avoiding embarrassment is getting expensive",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "domain": "tornikeo.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50729675",
+      "source": "hackernews",
+      "titleEn": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "domain": "gamemaker.io",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50732864",
+      "source": "hackernews",
+      "titleEn": "The end of freelance web development",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "domain": "marcarea.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50726701",
+      "source": "hackernews",
+      "titleEn": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "domain": "deepmind.google",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50748433",
+      "source": "hackernews",
+      "titleEn": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50753804",
+      "source": "hackernews",
+      "titleEn": "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "domain": "politico.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50749376",
+      "source": "hackernews",
+      "titleEn": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "domain": "openeurollm.eu",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50752861",
+      "source": "hackernews",
+      "titleEn": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "domain": "wojciechkulik.pl",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50818064",
+      "source": "hackernews",
+      "titleEn": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "domain": "github.com",
+      "reaction": 4
+    }
+  ]
+}
