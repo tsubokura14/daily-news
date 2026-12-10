@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-10",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-50826306",
+      "source": "hackernews",
+      "titleEn": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "domain": "soghoian.net",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50829167",
+      "source": "hackernews",
+      "titleEn": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "domain": "olo-desktop.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50833479",
+      "source": "hackernews",
+      "titleEn": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "domain": "sarajacobs.house.gov",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50823377",
+      "source": "hackernews",
+      "titleEn": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "domain": "weightspacelabs.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50828982",
+      "source": "hackernews",
+      "titleEn": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "domain": "oaklandside.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50826766",
+      "source": "hackernews",
+      "titleEn": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50820868",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: What are the best resources/examples for writing well?",
+      "url": "https://news.ycombinator.com/item?id=50820868",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50827884",
+      "source": "hackernews",
+      "titleEn": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "domain": "theregister.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50825254",
+      "source": "hackernews",
+      "titleEn": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "domain": "discuss.hashicorp.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50818663",
+      "source": "hackernews",
+      "titleEn": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "domain": "kodak.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50822944",
+      "source": "hackernews",
+      "titleEn": "Why are we taking AI executives seriously?",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50813672",
+      "source": "hackernews",
+      "titleEn": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "domain": "web.eecs.umich.edu",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50812260",
+      "source": "hackernews",
+      "titleEn": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50810899",
+      "source": "hackernews",
+      "titleEn": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "domain": "openrouter.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50813095",
+      "source": "hackernews",
+      "titleEn": "Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "domain": "nianticspatial.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50779419",
+      "source": "hackernews",
+      "titleEn": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "domain": "hatchery.build",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50825765",
+      "source": "hackernews",
+      "titleEn": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+      "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+      "domain": "windowslatest.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50775641",
+      "source": "hackernews",
+      "titleEn": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "domain": "anthropic.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50772169",
+      "source": "hackernews",
+      "titleEn": "Your Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "domain": "tornikeo.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50770970",
+      "source": "hackernews",
+      "titleEn": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "domain": "consumerrights.wiki",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50772977",
+      "source": "hackernews",
+      "titleEn": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50776982",
+      "source": "hackernews",
+      "titleEn": "The need for at least a third mobile OS option",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "domain": "blog.ovalerio.net",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50778049",
+      "source": "hackernews",
+      "titleEn": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no",
+      "domain": "openbridge.no",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50774578",
+      "source": "hackernews",
+      "titleEn": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "domain": "mistral.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50775795",
+      "source": "hackernews",
+      "titleEn": "Yes, P-256 is probably cooked",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "domain": "int08h.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50771319",
+      "source": "hackernews",
+      "titleEn": "California to require businesses to provide customers with human support",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "domain": "calmatters.digitaldemocracy.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50770612",
+      "source": "hackernews",
+      "titleEn": "FreeHand",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "domain": "microsoft.github.io",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50767100",
+      "source": "hackernews",
+      "titleEn": "I just heard from a reliable source that ECC P-256 was broken",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "domain": "schneier.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50773224",
+      "source": "hackernews",
+      "titleEn": "Why not rewrite ESLint in Rust?",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50764475",
+      "source": "hackernews",
+      "titleEn": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "domain": "spectrum.ieee.org",
+      "reaction": 5
+    }
+  ]
+}
