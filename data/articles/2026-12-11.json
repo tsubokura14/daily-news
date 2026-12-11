@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-11",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-50843712",
+      "source": "hackernews",
+      "titleEn": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "domain": "blog.dera.page",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50842081",
+      "source": "hackernews",
+      "titleEn": "Evangelion UI",
+      "url": "https://www.ff.bio/ui/evangelion",
+      "domain": "ff.bio",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50844197",
+      "source": "hackernews",
+      "titleEn": "Bring back netbooks please",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "domain": "jetgirl.art",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50843521",
+      "source": "hackernews",
+      "titleEn": "Attention really is all you need",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "domain": "nickalexander.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50836606",
+      "source": "hackernews",
+      "titleEn": "New Danish social network Theta reaches 86k users in two days",
+      "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
+      "domain": "cphpost.dk",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50841026",
+      "source": "hackernews",
+      "titleEn": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "domain": "blog.google",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50847856",
+      "source": "hackernews",
+      "titleEn": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50842801",
+      "source": "hackernews",
+      "titleEn": "The vulnerability flood is 40 years of technical debt [pdf]",
+      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+      "domain": "spaf.cerias.purdue.edu",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50842022",
+      "source": "hackernews",
+      "titleEn": "Private equity is making pet care worse, vets and owners say",
+      "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+      "domain": "berkeleyside.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50837516",
+      "source": "hackernews",
+      "titleEn": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50843242",
+      "source": "hackernews",
+      "titleEn": "Worst Car Rental Ever",
+      "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+      "domain": "blog.rongarret.info",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50836021",
+      "source": "hackernews",
+      "titleEn": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "domain": "blog.cloudflare.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50837118",
+      "source": "hackernews",
+      "titleEn": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "domain": "hyperknot.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50822139",
+      "source": "hackernews",
+      "titleEn": "Looks like the intelligence explosion will happen in 2027 after all",
+      "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
+      "domain": "lesswrong.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50833569",
+      "source": "hackernews",
+      "titleEn": "Run iOS 27 as an App on Android",
+      "url": "https://github.com/tiann/iDroid",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50844068",
+      "source": "hackernews",
+      "titleEn": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
+      "url": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
+      "domain": "bbc.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50826435",
+      "source": "hackernews",
+      "titleEn": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "domain": "aisi.gov.uk",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50832741",
+      "source": "hackernews",
+      "titleEn": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50784883",
+      "source": "hackernews",
+      "titleEn": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "domain": "hy.tencent.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50783703",
+      "source": "hackernews",
+      "titleEn": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "domain": "gist.github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50730738",
+      "source": "hackernews",
+      "titleEn": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "domain": "nsa.gov",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50783316",
+      "source": "hackernews",
+      "titleEn": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "domain": "potluria.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50785014",
+      "source": "hackernews",
+      "titleEn": "Cracking the cryptogram in a Zürich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "domain": "dogatekin.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50716851",
+      "source": "hackernews",
+      "titleEn": "I randomly started caring about coconut water",
+      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "domain": "natewooding.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50787397",
+      "source": "hackernews",
+      "titleEn": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "domain": "reuters.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50781297",
+      "source": "hackernews",
+      "titleEn": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50787332",
+      "source": "hackernews",
+      "titleEn": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "domain": "newrepublic.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50788769",
+      "source": "hackernews",
+      "titleEn": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50718402",
+      "source": "hackernews",
+      "titleEn": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "domain": "aboutamazon.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50848787",
+      "source": "hackernews",
+      "titleEn": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "domain": "trustmebrocertificateauthority.com",
+      "reaction": 4
+    }
+  ]
+}
