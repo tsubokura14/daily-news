@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-12",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-50857431",
+      "source": "hackernews",
+      "titleEn": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "domain": "openai.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50859578",
+      "source": "hackernews",
+      "titleEn": "Portable Markdown – A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "domain": "portablemarkdown.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50859326",
+      "source": "hackernews",
+      "titleEn": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "domain": "artificialanalysis.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50852005",
+      "source": "hackernews",
+      "titleEn": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "domain": "impidev.substack.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50856761",
+      "source": "hackernews",
+      "titleEn": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "domain": "blog.projectnightcrawler.dev",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50850418",
+      "source": "hackernews",
+      "titleEn": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "domain": "openface.co",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50855390",
+      "source": "hackernews",
+      "titleEn": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50836838",
+      "source": "hackernews",
+      "titleEn": "DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "domain": "reuters.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50850084",
+      "source": "hackernews",
+      "titleEn": "Compromising Global Passport, Visa and Immigration Systems",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "domain": "eaton-works.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50854703",
+      "source": "hackernews",
+      "titleEn": "Stop the STOP CSAM Act",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "domain": "blog.cryptographyengineering.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50847550",
+      "source": "hackernews",
+      "titleEn": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50781892",
+      "source": "hackernews",
+      "titleEn": "Intel confirms hyper-threading flaw across multiple CPU generations",
+      "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+      "domain": "techpowerup.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50856029",
+      "source": "hackernews",
+      "titleEn": "UK police are using phone-extraction technology against activists",
+      "url": "https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/",
+      "domain": "statewatch.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50792816",
+      "source": "hackernews",
+      "titleEn": "So all software is free as in money now?",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "domain": "matduggan.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50798828",
+      "source": "hackernews",
+      "titleEn": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50797973",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50790089",
+      "source": "hackernews",
+      "titleEn": "Anonymous Lean proof of resolution of singularities",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "domain": "math.ias.edu",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50800677",
+      "source": "hackernews",
+      "titleEn": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "domain": "openwall.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50790663",
+      "source": "hackernews",
+      "titleEn": "FreeCAD 26.3 released, moving to three releases a year",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50796504",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50797510",
+      "source": "hackernews",
+      "titleEn": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "domain": "fig.blue",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50793983",
+      "source": "hackernews",
+      "titleEn": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "domain": "teamviewer.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50828791",
+      "source": "hackernews",
+      "titleEn": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "domain": "openai.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50794739",
+      "source": "hackernews",
+      "titleEn": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "url": "https://www.int08h.com/post/p-256-obituary/",
+      "domain": "int08h.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50795410",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "url": "https://news.ycombinator.com/item?id=50795410",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50793627",
+      "source": "hackernews",
+      "titleEn": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "domain": "jakobmaier.at",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50797321",
+      "source": "hackernews",
+      "titleEn": "Small acts of kindness matter more than you think (2023)",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "domain": "vox.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50795676",
+      "source": "hackernews",
+      "titleEn": "Materia-UI: A Final Fantasy VII UI component library",
+      "url": "https://www.materia-ui.com/",
+      "domain": "materia-ui.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50753954",
+      "source": "hackernews",
+      "titleEn": "Electronic hardware design rules",
+      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "domain": "predictabledesigns.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50794287",
+      "source": "hackernews",
+      "titleEn": "Tesla and SpaceX end talks over merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "domain": "ft.com",
+      "reaction": 5
+    }
+  ]
+}
