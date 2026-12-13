@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-13",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-50870018",
+      "source": "hackernews",
+      "titleEn": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "domain": "science.caseyhandmer.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50867875",
+      "source": "hackernews",
+      "titleEn": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50865757",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50861500",
+      "source": "hackernews",
+      "titleEn": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "domain": "asteriskmag.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50863065",
+      "source": "hackernews",
+      "titleEn": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "domain": "danshapiro.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50852427",
+      "source": "hackernews",
+      "titleEn": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "domain": "cryptography-letter.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50864336",
+      "source": "hackernews",
+      "titleEn": "Apple Store subscription trial sign-ups",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "domain": "consumerrights.wiki",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50859662",
+      "source": "hackernews",
+      "titleEn": "Detecting unreported random number generation in scientific papers",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "domain": "moreisdifferent.blog",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50788801",
+      "source": "hackernews",
+      "titleEn": "My bike was stolen. I tracked it down and got it back",
+      "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+      "domain": "duggan.ie",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50810966",
+      "source": "hackernews",
+      "titleEn": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "domain": "blog.google",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50809071",
+      "source": "hackernews",
+      "titleEn": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "domain": "lesswrong.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50818064",
+      "source": "hackernews",
+      "titleEn": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50802204",
+      "source": "hackernews",
+      "titleEn": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50757517",
+      "source": "hackernews",
+      "titleEn": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "domain": "noemamag.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50810882",
+      "source": "hackernews",
+      "titleEn": "The EU is sneaking Chat Control through the backdoor",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "domain": "thomasfazi.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50805617",
+      "source": "hackernews",
+      "titleEn": "Tell HN: Ten years ago I asked HN for help",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50806994",
+      "source": "hackernews",
+      "titleEn": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "domain": "blog.klabbet.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50808749",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50814491",
+      "source": "hackernews",
+      "titleEn": "After the Lead Detonation in Iowa",
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "domain": "science.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50799160",
+      "source": "hackernews",
+      "postType": "show",
+      "titleEn": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "url": "https://defyallchallenges.com/",
+      "domain": "defyallchallenges.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50803268",
+      "source": "hackernews",
+      "titleEn": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "domain": "techcrunch.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50807594",
+      "source": "hackernews",
+      "titleEn": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "domain": "discuss.hashicorp.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50762585",
+      "source": "hackernews",
+      "titleEn": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "domain": "an.dywa.ng",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50873078",
+      "source": "hackernews",
+      "titleEn": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
+      "domain": "safe-c-project.github.io",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50870672",
+      "source": "hackernews",
+      "titleEn": "The extended Riemann hypothesis",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "domain": "math.mit.edu",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50872798",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: What are you optimistic about?",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "domain": "news.ycombinator.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50871407",
+      "source": "hackernews",
+      "titleEn": "Installing PWA just became way easier",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "domain": "blogs.windows.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50869171",
+      "source": "hackernews",
+      "titleEn": "Cat Petting Simulator",
+      "url": "https://pet-the-cat.pages.dev/",
+      "domain": "pet-the-cat.pages.dev",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50867196",
+      "source": "hackernews",
+      "titleEn": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "domain": "github.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50867581",
+      "source": "hackernews",
+      "titleEn": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "domain": "openwall.com",
+      "reaction": 4
+    }
+  ]
+}
