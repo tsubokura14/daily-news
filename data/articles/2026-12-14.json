@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-14",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-50880229",
+      "source": "hackernews",
+      "titleEn": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "domain": "gravitylinux.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50880426",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: What are you working on? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50880426",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50876802",
+      "source": "hackernews",
+      "titleEn": "First steps on a new server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "domain": "david.alvarezrosa.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50876124",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Best podcasts of 2026?",
+      "url": "https://news.ycombinator.com/item?id=50876124",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50869724",
+      "source": "hackernews",
+      "titleEn": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "domain": "mlq.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50883914",
+      "source": "hackernews",
+      "titleEn": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "domain": "kidscreen.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50879862",
+      "source": "hackernews",
+      "titleEn": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "domain": "sid.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50875702",
+      "source": "hackernews",
+      "titleEn": "Apple's password reset was offline with error 503",
+      "url": "https://iforgot.apple.com/",
+      "domain": "iforgot.apple.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50874752",
+      "source": "hackernews",
+      "titleEn": "Disappearing White Christmas",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "domain": "adriankrebs.ch",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50826306",
+      "source": "hackernews",
+      "titleEn": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "domain": "soghoian.net",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50779419",
+      "source": "hackernews",
+      "titleEn": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "domain": "hatchery.build",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50823377",
+      "source": "hackernews",
+      "titleEn": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "domain": "weightspacelabs.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50827884",
+      "source": "hackernews",
+      "titleEn": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "domain": "theregister.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50825254",
+      "source": "hackernews",
+      "titleEn": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "domain": "discuss.hashicorp.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50820868",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: What are the best resources/examples for writing well?",
+      "url": "https://news.ycombinator.com/item?id=50820868",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50818663",
+      "source": "hackernews",
+      "titleEn": "Kodak revives microfilm for long-term records preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "domain": "kodak.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50813672",
+      "source": "hackernews",
+      "titleEn": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "domain": "web.eecs.umich.edu",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50829167",
+      "source": "hackernews",
+      "titleEn": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "domain": "olo-desktop.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50812260",
+      "source": "hackernews",
+      "titleEn": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50810899",
+      "source": "hackernews",
+      "titleEn": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "domain": "openrouter.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50775641",
+      "source": "hackernews",
+      "titleEn": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "domain": "anthropic.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50828982",
+      "source": "hackernews",
+      "titleEn": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "domain": "oaklandside.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50772169",
+      "source": "hackernews",
+      "titleEn": "Your Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "domain": "tornikeo.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50826766",
+      "source": "hackernews",
+      "titleEn": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50875995",
+      "source": "hackernews",
+      "titleEn": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+      "domain": "arstechnica.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50882876",
+      "source": "hackernews",
+      "titleEn": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "domain": "vurt.org",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50854572",
+      "source": "hackernews",
+      "postType": "show",
+      "titleEn": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "url": "https://lasergrid.app/?from=rd-hn2",
+      "domain": "lasergrid.app",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50839932",
+      "source": "hackernews",
+      "titleEn": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+      "domain": "thedrive.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50851402",
+      "source": "hackernews",
+      "titleEn": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+      "domain": "arstechnica.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50879762",
+      "source": "hackernews",
+      "titleEn": "Google Fi adds Verizon as a second 5G network",
+      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "domain": "blog.google",
+      "reaction": 4
+    }
+  ]
+}
