@@ -3,19 +3,52 @@
   "status": "no-ai",
   "articles": [
     {
-      "id": "hn-50899404",
+      "id": "hn-50912948",
       "source": "hackernews",
-      "titleEn": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "domain": "simonwillison.net",
+      "titleEn": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "domain": "youtube.com",
       "reaction": 5
     },
     {
-      "id": "hn-50895017",
+      "id": "hn-50906571",
       "source": "hackernews",
-      "titleEn": "Skydive",
-      "url": "https://openai.com/index/meet-skydive/",
-      "domain": "openai.com",
+      "titleEn": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50909348",
+      "source": "hackernews",
+      "titleEn": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "domain": "blog.comma.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50913048",
+      "source": "hackernews",
+      "titleEn": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "domain": "openintelligence.foundation",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50908326",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50903585",
+      "source": "hackernews",
+      "titleEn": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "domain": "jonathannen.com",
       "reaction": 5
     },
     {
@@ -27,11 +60,28 @@
       "reaction": 5
     },
     {
-      "id": "hn-50895419",
+      "id": "hn-50899404",
       "source": "hackernews",
-      "titleEn": "Technical Review at Oxide",
-      "url": "https://rfd.shared.oxide.computer/rfd/0801",
-      "domain": "rfd.shared.oxide.computer",
+      "titleEn": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "domain": "simonwillison.net",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50906074",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50895017",
+      "source": "hackernews",
+      "titleEn": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "domain": "openai.com",
       "reaction": 5
     },
     {
@@ -40,6 +90,22 @@
       "titleEn": "HashiCorp HCP Terraform is still down after the weekend",
       "url": "https://status.hashicorp.com",
       "domain": "status.hashicorp.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50895419",
+      "source": "hackernews",
+      "titleEn": "Technical Review at Oxide",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "domain": "rfd.shared.oxide.computer",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50896804",
+      "source": "hackernews",
+      "titleEn": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "domain": "github.com",
       "reaction": 5
     },
     {
@@ -67,14 +133,6 @@
       "reaction": 5
     },
     {
-      "id": "hn-50894458",
-      "source": "hackernews",
-      "titleEn": "Permission received from Arm to keep running this site",
-      "url": "https://arm.jonpalmisc.com/?date=20261214",
-      "domain": "arm.jonpalmisc.com",
-      "reaction": 5
-    },
-    {
       "id": "hn-50888574",
       "source": "hackernews",
       "titleEn": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
@@ -83,11 +141,27 @@
       "reaction": 5
     },
     {
+      "id": "hn-50895210",
+      "source": "hackernews",
+      "titleEn": "I got hacked and now treat local security with more care",
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "domain": "mrlokans.work",
+      "reaction": 5
+    },
+    {
       "id": "hn-50888073",
       "source": "hackernews",
       "titleEn": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
       "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
       "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50894458",
+      "source": "hackernews",
+      "titleEn": "Permission received from Arm to keep running this site",
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "domain": "arm.jonpalmisc.com",
       "reaction": 5
     },
     {
@@ -108,14 +182,6 @@
       "reaction": 5
     },
     {
-      "id": "hn-50854703",
-      "source": "hackernews",
-      "titleEn": "Stop the STOP CSAM Act",
-      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-      "domain": "blog.cryptographyengineering.com",
-      "reaction": 5
-    },
-    {
       "id": "hn-50848787",
       "source": "hackernews",
       "titleEn": "Is your son an open source AI hacker?",
@@ -124,11 +190,27 @@
       "reaction": 5
     },
     {
+      "id": "hn-50854703",
+      "source": "hackernews",
+      "titleEn": "Stop the STOP CSAM Act",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "domain": "blog.cryptographyengineering.com",
+      "reaction": 5
+    },
+    {
       "id": "hn-50850418",
       "source": "hackernews",
       "titleEn": "OpenFace – A permanent archive for open-source AI models",
       "url": "https://openface.co/",
       "domain": "openface.co",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50842081",
+      "source": "hackernews",
+      "titleEn": "Evangelion UI",
+      "url": "https://www.ff.bio/ui/evangelion",
+      "domain": "ff.bio",
       "reaction": 5
     },
     {
@@ -148,22 +230,6 @@
       "reaction": 5
     },
     {
-      "id": "hn-50842081",
-      "source": "hackernews",
-      "titleEn": "Evangelion UI",
-      "url": "https://www.ff.bio/ui/evangelion",
-      "domain": "ff.bio",
-      "reaction": 5
-    },
-    {
-      "id": "hn-50859578",
-      "source": "hackernews",
-      "titleEn": "Portable Markdown – A PDF Alternative",
-      "url": "https://portablemarkdown.com",
-      "domain": "portablemarkdown.com",
-      "reaction": 5
-    },
-    {
       "id": "hn-50843712",
       "source": "hackernews",
       "titleEn": "GitLab pushes a prompt injection to every instance",
@@ -172,75 +238,11 @@
       "reaction": 5
     },
     {
-      "id": "hn-50850084",
+      "id": "hn-50859578",
       "source": "hackernews",
-      "titleEn": "Compromising Global Passport, Visa and Immigration Systems",
-      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-      "domain": "eaton-works.com",
-      "reaction": 5
-    },
-    {
-      "id": "hn-50837516",
-      "source": "hackernews",
-      "titleEn": "Qwen-SVG",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "domain": "github.com",
-      "reaction": 5
-    },
-    {
-      "id": "hn-50847856",
-      "source": "hackernews",
-      "titleEn": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "domain": "twitter.com",
-      "reaction": 5
-    },
-    {
-      "id": "hn-50856761",
-      "source": "hackernews",
-      "titleEn": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-      "domain": "blog.projectnightcrawler.dev",
-      "reaction": 5
-    },
-    {
-      "id": "hn-50844197",
-      "source": "hackernews",
-      "titleEn": "Bring back netbooks please",
-      "url": "https://jetgirl.art/bring-back-netbooks-please/",
-      "domain": "jetgirl.art",
-      "reaction": 5
-    },
-    {
-      "id": "hn-50843521",
-      "source": "hackernews",
-      "titleEn": "Attention really is all you need",
-      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-      "domain": "nickalexander.org",
-      "reaction": 5
-    },
-    {
-      "id": "hn-50841026",
-      "source": "hackernews",
-      "titleEn": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "domain": "blog.google",
-      "reaction": 5
-    },
-    {
-      "id": "hn-50842801",
-      "source": "hackernews",
-      "titleEn": "The vulnerability flood is 40 years of technical debt [pdf]",
-      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
-      "domain": "spaf.cerias.purdue.edu",
-      "reaction": 5
-    },
-    {
-      "id": "hn-50852005",
-      "source": "hackernews",
-      "titleEn": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "domain": "impidev.substack.com",
+      "titleEn": "Portable Markdown – A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "domain": "portablemarkdown.com",
       "reaction": 5
     }
   ]
