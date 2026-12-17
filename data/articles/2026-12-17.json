@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-17",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-50924202",
+      "source": "hackernews",
+      "titleEn": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "domain": "annas-archive.gl",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50925154",
+      "source": "hackernews",
+      "titleEn": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "domain": "ownyourphone.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50920167",
+      "source": "hackernews",
+      "titleEn": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "domain": "apple.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50927814",
+      "source": "hackernews",
+      "titleEn": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50921547",
+      "source": "hackernews",
+      "titleEn": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "domain": "blog.google",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50921788",
+      "source": "hackernews",
+      "titleEn": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "domain": "allstate.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50921426",
+      "source": "hackernews",
+      "titleEn": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "domain": "reuters.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50914441",
+      "source": "hackernews",
+      "titleEn": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "domain": "krebsonsecurity.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50915069",
+      "source": "hackernews",
+      "titleEn": "I figured out how to handle cell phones in my classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "domain": "jaywamsted.substack.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50911359",
+      "source": "hackernews",
+      "titleEn": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "domain": "thepricer.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50911482",
+      "source": "hackernews",
+      "titleEn": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "domain": "blog.google",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50905666",
+      "source": "hackernews",
+      "titleEn": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "domain": "go.dev",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50918608",
+      "source": "hackernews",
+      "titleEn": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+      "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+      "domain": "ft.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50861500",
+      "source": "hackernews",
+      "titleEn": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "domain": "asteriskmag.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50872798",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: What are you optimistic about?",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50852427",
+      "source": "hackernews",
+      "titleEn": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "domain": "cryptography-letter.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50870018",
+      "source": "hackernews",
+      "titleEn": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "domain": "science.caseyhandmer.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50863065",
+      "source": "hackernews",
+      "titleEn": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "domain": "danshapiro.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50870672",
+      "source": "hackernews",
+      "titleEn": "The extended Riemann hypothesis",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "domain": "math.mit.edu",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50867875",
+      "source": "hackernews",
+      "titleEn": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50869171",
+      "source": "hackernews",
+      "titleEn": "Cat Petting Simulator",
+      "url": "https://pet-the-cat.pages.dev/",
+      "domain": "pet-the-cat.pages.dev",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50865757",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50873078",
+      "source": "hackernews",
+      "titleEn": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
+      "domain": "safe-c-project.github.io",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50864336",
+      "source": "hackernews",
+      "titleEn": "Apple Store subscription trial sign-ups",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "domain": "consumerrights.wiki",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50859662",
+      "source": "hackernews",
+      "titleEn": "Detecting unreported random number generation in scientific papers",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "domain": "moreisdifferent.blog",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50837516",
+      "source": "hackernews",
+      "titleEn": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50844197",
+      "source": "hackernews",
+      "titleEn": "Bring back netbooks please",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "domain": "jetgirl.art",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50847856",
+      "source": "hackernews",
+      "titleEn": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50850084",
+      "source": "hackernews",
+      "titleEn": "Compromising Global Passport, Visa and Immigration Systems",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "domain": "eaton-works.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50843521",
+      "source": "hackernews",
+      "titleEn": "Attention really is all you need",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "domain": "nickalexander.org",
+      "reaction": 5
+    }
+  ]
+}
