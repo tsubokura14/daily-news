@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-18",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-50940325",
+      "source": "hackernews",
+      "titleEn": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "domain": "mistral.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50936183",
+      "source": "hackernews",
+      "titleEn": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "domain": "openmedia.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50936753",
+      "source": "hackernews",
+      "titleEn": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "domain": "opencode.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50924121",
+      "source": "hackernews",
+      "titleEn": "Internet Friends",
+      "url": "https://xkcd.com/3338/",
+      "domain": "xkcd.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50938868",
+      "source": "hackernews",
+      "titleEn": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "domain": "anthropic.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50936177",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50931374",
+      "source": "hackernews",
+      "titleEn": "Reflections on xkcd's “Internet Friends”",
+      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "domain": "standingpad.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50933107",
+      "source": "hackernews",
+      "titleEn": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50926931",
+      "source": "hackernews",
+      "titleEn": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "domain": "windscribe.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50927980",
+      "source": "hackernews",
+      "titleEn": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50928210",
+      "source": "hackernews",
+      "titleEn": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "domain": "seclists.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50924548",
+      "source": "hackernews",
+      "titleEn": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "domain": "dbg.re",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50930674",
+      "source": "hackernews",
+      "titleEn": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "domain": "proofsandprompts.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50921804",
+      "source": "hackernews",
+      "titleEn": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "domain": "fast.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50920909",
+      "source": "hackernews",
+      "titleEn": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50925121",
+      "source": "hackernews",
+      "titleEn": "Upcoming Critical PHP Security Release",
+      "url": "https://www.php.net/archive/2026.php",
+      "domain": "php.net",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50916849",
+      "source": "hackernews",
+      "titleEn": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+      "domain": "upi.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50880229",
+      "source": "hackernews",
+      "titleEn": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "domain": "gravitylinux.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50882876",
+      "source": "hackernews",
+      "titleEn": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "domain": "vurt.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50893962",
+      "source": "hackernews",
+      "titleEn": "I cut GTA Online loading times by 70% (2021)",
+      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+      "domain": "nee.lv",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50876124",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Best podcasts of 2026?",
+      "url": "https://news.ycombinator.com/item?id=50876124",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50839932",
+      "source": "hackernews",
+      "titleEn": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+      "domain": "thedrive.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50876802",
+      "source": "hackernews",
+      "titleEn": "First steps on a new server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "domain": "david.alvarezrosa.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50880426",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: What are you working on? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50880426",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50879862",
+      "source": "hackernews",
+      "titleEn": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "domain": "sid.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50875702",
+      "source": "hackernews",
+      "titleEn": "Apple's password reset was offline with error 503",
+      "url": "https://iforgot.apple.com/",
+      "domain": "iforgot.apple.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50869724",
+      "source": "hackernews",
+      "titleEn": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "domain": "mlq.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50871407",
+      "source": "hackernews",
+      "titleEn": "Installing PWA just became way easier",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "domain": "blogs.windows.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50874752",
+      "source": "hackernews",
+      "titleEn": "Disappearing White Christmas",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "domain": "adriankrebs.ch",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50841026",
+      "source": "hackernews",
+      "titleEn": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "domain": "blog.google",
+      "reaction": 5
+    }
+  ]
+}
