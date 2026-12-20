@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-20",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-50968353",
+      "source": "hackernews",
+      "titleEn": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50965083",
+      "source": "hackernews",
+      "titleEn": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50966598",
+      "source": "hackernews",
+      "titleEn": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50962809",
+      "source": "hackernews",
+      "titleEn": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50964784",
+      "source": "hackernews",
+      "titleEn": "The wastefulness of tech",
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "domain": "tadaima.bearblog.dev",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50960304",
+      "source": "hackernews",
+      "titleEn": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "domain": "anthropic.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50960211",
+      "source": "hackernews",
+      "titleEn": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "domain": "weirdware.io",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50906571",
+      "source": "hackernews",
+      "titleEn": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50909348",
+      "source": "hackernews",
+      "titleEn": "openpilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "domain": "blog.comma.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50912948",
+      "source": "hackernews",
+      "titleEn": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "domain": "youtube.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50957554",
+      "source": "hackernews",
+      "titleEn": "Luigi Mangione sentenced to 35 years in prison",
+      "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+      "domain": "reuters.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50895017",
+      "source": "hackernews",
+      "titleEn": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "domain": "openai.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50913048",
+      "source": "hackernews",
+      "titleEn": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "domain": "openintelligence.foundation",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50899404",
+      "source": "hackernews",
+      "titleEn": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "domain": "simonwillison.net",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50908326",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50903585",
+      "source": "hackernews",
+      "titleEn": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "domain": "jonathannen.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50893169",
+      "source": "hackernews",
+      "titleEn": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "domain": "gemini.google",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50894248",
+      "source": "hackernews",
+      "titleEn": "No home",
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
+      "domain": "ethanmarcotte.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50896804",
+      "source": "hackernews",
+      "titleEn": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50895419",
+      "source": "hackernews",
+      "titleEn": "Technical Review at Oxide",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "domain": "rfd.shared.oxide.computer",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50894420",
+      "source": "hackernews",
+      "titleEn": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50906074",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50895210",
+      "source": "hackernews",
+      "titleEn": "I got hacked and now treat local security with more care",
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "domain": "mrlokans.work",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50894458",
+      "source": "hackernews",
+      "titleEn": "Permission received from Arm to keep running this site",
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "domain": "arm.jonpalmisc.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50890747",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50971112",
+      "source": "hackernews",
+      "titleEn": "Don't Pay Claude API Rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "domain": "lukasschwab.me",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50965110",
+      "source": "hackernews",
+      "titleEn": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "domain": "quin.fyi",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50955613",
+      "source": "hackernews",
+      "titleEn": "City Wikis could make the internet kinda fun again",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "domain": "weirdgloop.org",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50961166",
+      "source": "hackernews",
+      "titleEn": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "domain": "theguardian.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50951469",
+      "source": "hackernews",
+      "titleEn": "Notes from atop the A.I. summit",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "domain": "idlewords.com",
+      "reaction": 4
+    }
+  ]
+}
