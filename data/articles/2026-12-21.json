@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-21",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-50977627",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50976255",
+      "source": "hackernews",
+      "titleEn": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50975635",
+      "source": "hackernews",
+      "titleEn": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "domain": "lemmy.ml",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50972208",
+      "source": "hackernews",
+      "titleEn": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "domain": "alphaxiv.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50965782",
+      "source": "hackernews",
+      "titleEn": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "domain": "theregister.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50978627",
+      "source": "hackernews",
+      "titleEn": "It's already too late",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "domain": "geohot.github.io",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50968901",
+      "source": "hackernews",
+      "titleEn": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50925154",
+      "source": "hackernews",
+      "titleEn": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "domain": "ownyourphone.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50924202",
+      "source": "hackernews",
+      "titleEn": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "domain": "annas-archive.gl",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50920167",
+      "source": "hackernews",
+      "titleEn": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "domain": "apple.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50911359",
+      "source": "hackernews",
+      "titleEn": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "domain": "thepricer.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50921426",
+      "source": "hackernews",
+      "titleEn": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "domain": "reuters.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50914441",
+      "source": "hackernews",
+      "titleEn": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "domain": "krebsonsecurity.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50921788",
+      "source": "hackernews",
+      "titleEn": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "domain": "allstate.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50911482",
+      "source": "hackernews",
+      "titleEn": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "domain": "blog.google",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50915069",
+      "source": "hackernews",
+      "titleEn": "I figured out how to handle cell phones in my classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "domain": "jaywamsted.substack.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50921547",
+      "source": "hackernews",
+      "titleEn": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "domain": "blog.google",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50927814",
+      "source": "hackernews",
+      "titleEn": "I don't want your Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50918608",
+      "source": "hackernews",
+      "titleEn": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+      "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+      "domain": "ft.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50980867",
+      "source": "hackernews",
+      "titleEn": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "domain": "paul.koeck.dev",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50982994",
+      "source": "hackernews",
+      "titleEn": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "domain": "petervijeh.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50952276",
+      "source": "hackernews",
+      "titleEn": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "domain": "sebastianraschka.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50935846",
+      "source": "hackernews",
+      "titleEn": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "domain": "core77.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50979750",
+      "source": "hackernews",
+      "titleEn": "A 17 year old macOS bug",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "domain": "blog.yossarian.net",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50975131",
+      "source": "hackernews",
+      "postType": "show",
+      "titleEn": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "domain": "news.ycombinator.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50979897",
+      "source": "hackernews",
+      "titleEn": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "domain": "github.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50974454",
+      "source": "hackernews",
+      "titleEn": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "domain": "colinhacks.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50945257",
+      "source": "hackernews",
+      "titleEn": "We Still Need to Memorise",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "domain": "dcaulfield.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50937697",
+      "source": "hackernews",
+      "titleEn": "Rome: Rise and Fall – A new C64 strategy game",
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "domain": "windigoproductions.itch.io",
+      "reaction": 4
+    },
+    {
+      "id": "hn-50975293",
+      "source": "hackernews",
+      "titleEn": "40C3 – Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "domain": "fahrplan.events.ccc.de",
+      "reaction": 4
+    }
+  ]
+}
