@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-23",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-51012156",
+      "source": "hackernews",
+      "titleEn": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "domain": "space.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51008586",
+      "source": "hackernews",
+      "titleEn": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "domain": "mistral.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51006486",
+      "source": "hackernews",
+      "titleEn": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
+      "domain": "aurorasilicon.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51006911",
+      "source": "hackernews",
+      "titleEn": "Endometriosis: A cancer-like phenomenon",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "domain": "intechopen.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51005157",
+      "source": "hackernews",
+      "titleEn": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "domain": "developer.bosch-homecomfortgroup.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51002442",
+      "source": "hackernews",
+      "titleEn": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "domain": "comentr.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51002896",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51009951",
+      "source": "hackernews",
+      "titleEn": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "domain": "claude.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51010756",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Are you going to stop using Claude at work?",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51000839",
+      "source": "hackernews",
+      "titleEn": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "domain": "mutable.cc",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51000756",
+      "source": "hackernews",
+      "titleEn": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "domain": "kimi.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51004044",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50999634",
+      "source": "hackernews",
+      "titleEn": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "domain": "simonwillison.net",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50996047",
+      "source": "hackernews",
+      "titleEn": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "domain": "commontraces.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50999499",
+      "source": "hackernews",
+      "titleEn": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51000903",
+      "source": "hackernews",
+      "titleEn": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51002983",
+      "source": "hackernews",
+      "titleEn": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50994007",
+      "source": "hackernews",
+      "titleEn": "Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "domain": "antigravity.google",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50955002",
+      "source": "hackernews",
+      "titleEn": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ATor/",
+      "domain": "project-elyx.github.io",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50950000",
+      "source": "hackernews",
+      "titleEn": "IP address retention by ISPs approved in Germany",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "domain": "bundestag.de",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50957517",
+      "source": "hackernews",
+      "titleEn": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "domain": "dev.meta.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50953587",
+      "source": "hackernews",
+      "titleEn": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "domain": "blog.google",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50958822",
+      "source": "hackernews",
+      "titleEn": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "domain": "modulovalue.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50953345",
+      "source": "hackernews",
+      "titleEn": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50957790",
+      "source": "hackernews",
+      "titleEn": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://portwatch-vi.xyz/",
+      "domain": "portwatch-vi.xyz",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50947153",
+      "source": "hackernews",
+      "titleEn": "The Hacker News community in your city",
+      "url": "https://meet.hn",
+      "domain": "meet.hn",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50947421",
+      "source": "hackernews",
+      "titleEn": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50930817",
+      "source": "hackernews",
+      "titleEn": "Unshredding the Epstein Files",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "domain": "thijs.net",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50951237",
+      "source": "hackernews",
+      "titleEn": "Long Live Anna's Archive",
+      "url": "https://murugappan.com/long-live-annas-archive/",
+      "domain": "murugappan.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50957123",
+      "source": "hackernews",
+      "titleEn": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "domain": "cockroachlabs.com",
+      "reaction": 5
+    }
+  ]
+}
