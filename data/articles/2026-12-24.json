@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-24",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-50999769",
+      "source": "hackernews",
+      "titleEn": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "domain": "borischerny.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51025885",
+      "source": "hackernews",
+      "titleEn": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "domain": "eieio.games",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51027707",
+      "source": "hackernews",
+      "titleEn": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51019176",
+      "source": "hackernews",
+      "titleEn": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "domain": "platform.kimi.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51023153",
+      "source": "hackernews",
+      "titleEn": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "url": "https://yle.fi/a/74-20263893",
+      "domain": "yle.fi",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51022690",
+      "source": "hackernews",
+      "titleEn": "Undocumented Hacker News Features",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51008888",
+      "source": "hackernews",
+      "titleEn": "Tell HN: Upvote interesting stories on /newest",
+      "url": "https://news.ycombinator.com/item?id=51008888",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51017091",
+      "source": "hackernews",
+      "titleEn": "Clint Eastwood has died",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "domain": "nytimes.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51012951",
+      "source": "hackernews",
+      "titleEn": "Verified ZDR",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "domain": "openrouter.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51016411",
+      "source": "hackernews",
+      "titleEn": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51012173",
+      "source": "hackernews",
+      "titleEn": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "domain": "blog.google",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51008021",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Best book you read in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51008021",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51020354",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51019938",
+      "source": "hackernews",
+      "titleEn": "Tell HN: Claude is stopping my everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51025030",
+      "source": "hackernews",
+      "titleEn": "Tell HN: Anthropic doesn't need you forever",
+      "url": "https://news.ycombinator.com/item?id=51025030",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51013015",
+      "source": "hackernews",
+      "titleEn": "The Blood programming language",
+      "url": "https://github.com/anomalyco/blood",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51011848",
+      "source": "hackernews",
+      "titleEn": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "domain": "humanparadox.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51022703",
+      "source": "hackernews",
+      "titleEn": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "domain": "notebookcheck.net",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50984235",
+      "source": "hackernews",
+      "titleEn": "EY study finds AI value is lost where work hasn’t been redesigned",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "domain": "ey.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50988234",
+      "source": "hackernews",
+      "titleEn": "Working on Servo and improving the web platform for everyone",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "domain": "blogs.igalia.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50968353",
+      "source": "hackernews",
+      "titleEn": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50966598",
+      "source": "hackernews",
+      "titleEn": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50960304",
+      "source": "hackernews",
+      "titleEn": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "domain": "anthropic.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50962809",
+      "source": "hackernews",
+      "titleEn": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50965083",
+      "source": "hackernews",
+      "titleEn": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50961166",
+      "source": "hackernews",
+      "titleEn": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "domain": "theguardian.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50960211",
+      "source": "hackernews",
+      "titleEn": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "domain": "weirdware.io",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50951469",
+      "source": "hackernews",
+      "titleEn": "Notes from atop the A.I. summit",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "domain": "idlewords.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51030873",
+      "source": "hackernews",
+      "titleEn": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "domain": "micjm.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51030446",
+      "source": "hackernews",
+      "titleEn": "I Stand with ASML",
+      "url": "https://lithowar.com/stand-with-asml/",
+      "domain": "lithowar.com",
+      "reaction": 4
+    }
+  ]
+}
