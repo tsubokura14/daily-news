@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-25",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-51027595",
+      "source": "hackernews",
+      "titleEn": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "domain": "semafor.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50991550",
+      "source": "hackernews",
+      "titleEn": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "domain": "gist.github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51039008",
+      "source": "hackernews",
+      "titleEn": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "domain": "jeffgeerling.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51039205",
+      "source": "hackernews",
+      "titleEn": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51036098",
+      "source": "hackernews",
+      "titleEn": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "domain": "reuters.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51036170",
+      "source": "hackernews",
+      "titleEn": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "domain": "vectorwire.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51042083",
+      "source": "hackernews",
+      "titleEn": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51033885",
+      "source": "hackernews",
+      "titleEn": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "domain": "fermionresearch.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51030851",
+      "source": "hackernews",
+      "titleEn": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "domain": "devin.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51028704",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Books where one page holds what took you years to learn?",
+      "url": "https://news.ycombinator.com/item?id=51028704",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51032133",
+      "source": "hackernews",
+      "titleEn": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "domain": "openai.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51026332",
+      "source": "hackernews",
+      "postType": "show",
+      "titleEn": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "domain": "adriankrebs.ch",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51019482",
+      "source": "hackernews",
+      "titleEn": "Baldur's Gate II",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "domain": "filfre.net",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50998293",
+      "source": "hackernews",
+      "titleEn": "New York governor vetoes threat to the open web",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "domain": "eff.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51036911",
+      "source": "hackernews",
+      "titleEn": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "domain": "reddit.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50925154",
+      "source": "hackernews",
+      "titleEn": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "domain": "ownyourphone.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50977627",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50924202",
+      "source": "hackernews",
+      "titleEn": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "domain": "annas-archive.gl",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50950472",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Should HN have its own /meet page?",
+      "url": "https://news.ycombinator.com/item?id=50950472",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50976255",
+      "source": "hackernews",
+      "titleEn": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50972208",
+      "source": "hackernews",
+      "titleEn": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "domain": "alphaxiv.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50978627",
+      "source": "hackernews",
+      "titleEn": "It's already too late",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "domain": "geohot.github.io",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50975131",
+      "source": "hackernews",
+      "postType": "show",
+      "titleEn": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50974454",
+      "source": "hackernews",
+      "titleEn": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "domain": "colinhacks.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50975635",
+      "source": "hackernews",
+      "titleEn": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "domain": "lemmy.ml",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50965782",
+      "source": "hackernews",
+      "titleEn": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "domain": "theregister.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50968901",
+      "source": "hackernews",
+      "titleEn": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50928360",
+      "source": "hackernews",
+      "titleEn": "Google Search now forcing login after 30 results",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "domain": "seroundtable.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50912948",
+      "source": "hackernews",
+      "titleEn": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "domain": "youtube.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51041924",
+      "source": "hackernews",
+      "titleEn": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "domain": "openwall.com",
+      "reaction": 4
+    }
+  ]
+}
