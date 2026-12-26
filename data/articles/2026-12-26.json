@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-26",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-51052051",
+      "source": "hackernews",
+      "titleEn": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "domain": "freenet.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51049398",
+      "source": "hackernews",
+      "titleEn": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "domain": "grugbrain.dev",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51050196",
+      "source": "hackernews",
+      "titleEn": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "domain": "discourse.nixos.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51048937",
+      "source": "hackernews",
+      "titleEn": "Opus disagreed with my decisions changed my project and lied about it",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51046440",
+      "source": "hackernews",
+      "titleEn": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51030842",
+      "source": "hackernews",
+      "titleEn": "The hard problem of consciousness doesn't correlate with anything",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "domain": "astralcodexten.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50999227",
+      "source": "hackernews",
+      "titleEn": "“I can't give you that tokenizer”",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "domain": "claude.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50995718",
+      "source": "hackernews",
+      "titleEn": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "domain": "anthropic.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50993391",
+      "source": "hackernews",
+      "titleEn": "Pi Roam",
+      "url": "https://pi.dev/roam",
+      "domain": "pi.dev",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50924121",
+      "source": "hackernews",
+      "titleEn": "Internet Friends",
+      "url": "https://xkcd.com/3338/",
+      "domain": "xkcd.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50990681",
+      "source": "hackernews",
+      "titleEn": "OpenAI Voyager",
+      "url": "https://openai.com/index/voyager/",
+      "domain": "openai.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50936183",
+      "source": "hackernews",
+      "titleEn": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "domain": "openmedia.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50918178",
+      "source": "hackernews",
+      "titleEn": "ADHD Simulator",
+      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+      "domain": "straitstimes.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50940325",
+      "source": "hackernews",
+      "titleEn": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "domain": "mistral.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50982847",
+      "source": "hackernews",
+      "titleEn": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "domain": "openai.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50989599",
+      "source": "hackernews",
+      "titleEn": "Meta Spies on Muse Conversations",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "domain": "schneier.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50960937",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50983207",
+      "source": "hackernews",
+      "titleEn": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "domain": "verne.sh",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50988103",
+      "source": "hackernews",
+      "titleEn": "Not a great way for paying back what you learned from others",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50944080",
+      "source": "hackernews",
+      "titleEn": "Pangram Bounty Claimed",
+      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+      "domain": "pangram.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50936753",
+      "source": "hackernews",
+      "titleEn": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "domain": "opencode.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50926931",
+      "source": "hackernews",
+      "titleEn": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "domain": "windscribe.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51053147",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "domain": "news.ycombinator.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51050669",
+      "source": "hackernews",
+      "titleEn": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "domain": "docs.inference.coop",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51053272",
+      "source": "hackernews",
+      "titleEn": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "domain": "mpov.timmorgan.org",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51053511",
+      "source": "hackernews",
+      "titleEn": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "domain": "github.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51046184",
+      "source": "hackernews",
+      "titleEn": "A proposal for a new KDE design system",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "domain": "thelibre.news",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51049767",
+      "source": "hackernews",
+      "titleEn": "Post-Millennium Problem 1",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+      "domain": "johncarlosbaez.wordpress.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51052301",
+      "source": "hackernews",
+      "titleEn": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "domain": "austinhenley.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51050528",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "domain": "news.ycombinator.com",
+      "reaction": 4
+    }
+  ]
+}
