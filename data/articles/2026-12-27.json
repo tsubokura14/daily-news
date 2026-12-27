@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-27",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-51062875",
+      "source": "hackernews",
+      "titleEn": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "domain": "epoch.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51061881",
+      "source": "hackernews",
+      "titleEn": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51061657",
+      "source": "hackernews",
+      "titleEn": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "domain": "aaronfeller.substack.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51062162",
+      "source": "hackernews",
+      "titleEn": "If using Opus 5.6, check your projects and skills with a different provider",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "domain": "reddit.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51054158",
+      "source": "hackernews",
+      "titleEn": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "domain": "highcaffeinecontent.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51053188",
+      "source": "hackernews",
+      "titleEn": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51060623",
+      "source": "hackernews",
+      "titleEn": "Lost our home in Georgia to eminent domain for a data center",
+      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51008586",
+      "source": "hackernews",
+      "titleEn": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "domain": "mistral.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51002442",
+      "source": "hackernews",
+      "titleEn": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "domain": "comentr.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51002896",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51012156",
+      "source": "hackernews",
+      "titleEn": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "domain": "space.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51000839",
+      "source": "hackernews",
+      "titleEn": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "domain": "mutable.cc",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51006486",
+      "source": "hackernews",
+      "titleEn": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
+      "domain": "aurorasilicon.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51000756",
+      "source": "hackernews",
+      "titleEn": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "domain": "kimi.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50996047",
+      "source": "hackernews",
+      "titleEn": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "domain": "commontraces.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50999634",
+      "source": "hackernews",
+      "titleEn": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "domain": "simonwillison.net",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51005157",
+      "source": "hackernews",
+      "titleEn": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "domain": "developer.bosch-homecomfortgroup.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51006911",
+      "source": "hackernews",
+      "titleEn": "Endometriosis: A cancer-like phenomenon",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "domain": "intechopen.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50999499",
+      "source": "hackernews",
+      "titleEn": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51004044",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50994007",
+      "source": "hackernews",
+      "titleEn": "Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "domain": "antigravity.google",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51009951",
+      "source": "hackernews",
+      "titleEn": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "domain": "claude.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51000903",
+      "source": "hackernews",
+      "titleEn": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51010756",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Are you going to stop using Claude at work?",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51002983",
+      "source": "hackernews",
+      "titleEn": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50994244",
+      "source": "hackernews",
+      "titleEn": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+      "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+      "domain": "micjm.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51066798",
+      "source": "hackernews",
+      "titleEn": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "domain": "lesswrong.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51066416",
+      "source": "hackernews",
+      "titleEn": "UK Pirate Radio – Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
+      "domain": "ukpirateradio.co.uk",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51055663",
+      "source": "hackernews",
+      "titleEn": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "domain": "michiganmedicine.org",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51066178",
+      "source": "hackernews",
+      "titleEn": "C/C++: Faster Than Light Compiler",
+      "url": "https://rysana.com/ftlc",
+      "domain": "rysana.com",
+      "reaction": 4
+    }
+  ]
+}
