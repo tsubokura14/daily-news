@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-28",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-51074546",
+      "source": "hackernews",
+      "titleEn": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "domain": "joshstrange.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51072633",
+      "source": "hackernews",
+      "titleEn": "New Collision Attacks on SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "domain": "eprint.iacr.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51073598",
+      "source": "hackernews",
+      "titleEn": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "domain": "epoch.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51072336",
+      "source": "hackernews",
+      "titleEn": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "domain": "asahilinux.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51073273",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "url": "https://news.ycombinator.com/item?id=51073273",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51070087",
+      "source": "hackernews",
+      "titleEn": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "domain": "bsos.umd.edu",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51072023",
+      "source": "hackernews",
+      "titleEn": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "domain": "nippon.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51025885",
+      "source": "hackernews",
+      "titleEn": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "domain": "eieio.games",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51063238",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: What is with the whole stop reading code posts?",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51008888",
+      "source": "hackernews",
+      "titleEn": "Tell HN: Upvote interesting stories on /newest",
+      "url": "https://news.ycombinator.com/item?id=51008888",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-50999769",
+      "source": "hackernews",
+      "titleEn": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "domain": "borischerny.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51008021",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Best book you read in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51008021",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51012173",
+      "source": "hackernews",
+      "titleEn": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "domain": "blog.google",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51012951",
+      "source": "hackernews",
+      "titleEn": "Verified ZDR",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "domain": "openrouter.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51017091",
+      "source": "hackernews",
+      "titleEn": "Clint Eastwood has died",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "domain": "nytimes.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51022690",
+      "source": "hackernews",
+      "titleEn": "Undocumented Hacker News Features",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51019176",
+      "source": "hackernews",
+      "titleEn": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "domain": "platform.kimi.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51016411",
+      "source": "hackernews",
+      "titleEn": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51030873",
+      "source": "hackernews",
+      "titleEn": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "domain": "micjm.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51011848",
+      "source": "hackernews",
+      "titleEn": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "domain": "humanparadox.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51013015",
+      "source": "hackernews",
+      "titleEn": "The Blood programming language",
+      "url": "https://github.com/anomalyco/blood",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51019938",
+      "source": "hackernews",
+      "titleEn": "Tell HN: Claude is stopping my everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51020354",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51080048",
+      "source": "hackernews",
+      "titleEn": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "domain": "axxzywastaken.github.io",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51075712",
+      "source": "hackernews",
+      "titleEn": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "domain": "chunkofcoal.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51045308",
+      "source": "hackernews",
+      "titleEn": "Everything I know about arithmetic tensor geometry",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "domain": "blog.sigfpe.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51073734",
+      "source": "hackernews",
+      "titleEn": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "url": "https://tinyapps.org/",
+      "domain": "tinyapps.org",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51074580",
+      "source": "hackernews",
+      "titleEn": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "domain": "events.ccc.de",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51076855",
+      "source": "hackernews",
+      "titleEn": "New stool test detects 90% of colorectal cancer cases",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "domain": "sciencedaily.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51023882",
+      "source": "hackernews",
+      "titleEn": "I built a camera lens that works like the human eye [video]",
+      "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+      "domain": "youtube.com",
+      "reaction": 4
+    }
+  ]
+}
