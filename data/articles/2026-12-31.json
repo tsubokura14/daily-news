@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-31",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-51120999",
+      "source": "hackernews",
+      "titleEn": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "domain": "ladybird.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51120884",
+      "source": "hackernews",
+      "titleEn": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "domain": "jonathanlhuang.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51117176",
+      "source": "hackernews",
+      "titleEn": "A list of websites that are closed for the holidays",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "domain": "adriankrebs.ch",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51121955",
+      "source": "hackernews",
+      "titleEn": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "domain": "nytimes.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51090202",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51119124",
+      "source": "hackernews",
+      "titleEn": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "domain": "washingtonpost.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51094394",
+      "source": "hackernews",
+      "titleEn": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+      "domain": "reddit.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51114459",
+      "source": "hackernews",
+      "titleEn": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51062875",
+      "source": "hackernews",
+      "titleEn": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "domain": "epoch.ai",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51072509",
+      "source": "hackernews",
+      "titleEn": "He was one of the world’s most wanted men, so he bought a west African country",
+      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "domain": "pulitzercenter.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51061881",
+      "source": "hackernews",
+      "titleEn": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51061657",
+      "source": "hackernews",
+      "titleEn": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "domain": "aaronfeller.substack.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51062162",
+      "source": "hackernews",
+      "titleEn": "If using Opus 5.6, check your projects and skills with a different provider",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "domain": "reddit.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51060623",
+      "source": "hackernews",
+      "titleEn": "Lost our home in Georgia to eminent domain for a data center",
+      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51125724",
+      "source": "hackernews",
+      "titleEn": "NIST – Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "domain": "csrc.nist.gov",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51120890",
+      "source": "hackernews",
+      "titleEn": "Vegetables are now half as nutritious than 60 years ago",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "domain": "independent.co.uk",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51125212",
+      "source": "hackernews",
+      "titleEn": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "domain": "nickdrozd.github.io",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51121362",
+      "source": "hackernews",
+      "titleEn": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "domain": "chuck.is",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51120843",
+      "source": "hackernews",
+      "titleEn": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "domain": "github.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51123718",
+      "source": "hackernews",
+      "titleEn": "RSS is the best social media network/platform/protocol, here's why",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "domain": "chrs.wales",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51125003",
+      "source": "hackernews",
+      "titleEn": "Cryptography's Main-Character-Syndrome Problem",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "domain": "metzdowd.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51123381",
+      "source": "hackernews",
+      "titleEn": "Terminal Graphics Kit",
+      "url": "https://www.tgk.dev/",
+      "domain": "tgk.dev",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51125566",
+      "source": "hackernews",
+      "titleEn": "When models prefer what humans strongly reject: Revision in open-ended domains",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "domain": "arxiv.org",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51118740",
+      "source": "hackernews",
+      "titleEn": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "domain": "media.ccc.de",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51125217",
+      "source": "hackernews",
+      "titleEn": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "domain": "nsa.gov",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51119713",
+      "source": "hackernews",
+      "titleEn": "Who gets the moon's radio spectrum?",
+      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "domain": "spectrum.ieee.org",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51076195",
+      "source": "hackernews",
+      "titleEn": "ARMing Java: digging into an obscure hardware JVM",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "domain": "fractalfir.github.io",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51121758",
+      "source": "hackernews",
+      "titleEn": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "domain": "lawcommentary.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51123175",
+      "source": "hackernews",
+      "titleEn": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+      "url": "https://massr.net/maths/two-synthetic-rh/",
+      "domain": "massr.net",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51121469",
+      "source": "hackernews",
+      "titleEn": "Withings' reverses banning GrapheneOS after pressure",
+      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+      "domain": "support.withings.com",
+      "reaction": 4
+    }
+  ]
+}
