@@ -1,0 +1,249 @@
+{
+  "date": "2027-01-02",
+  "status": "no-ai",
+  "articles": [
+    {
+      "id": "hn-51147014",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51148915",
+      "source": "hackernews",
+      "titleEn": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "domain": "microsoft.github.io",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51147917",
+      "source": "hackernews",
+      "titleEn": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "domain": "codemanship.wordpress.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51146184",
+      "source": "hackernews",
+      "titleEn": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "domain": "charemza.name",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51146328",
+      "source": "hackernews",
+      "postType": "ask",
+      "titleEn": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51147543",
+      "source": "hackernews",
+      "titleEn": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "domain": "thereader.mitpress.mit.edu",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51137492",
+      "source": "hackernews",
+      "titleEn": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "domain": "thelastshelf.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51137210",
+      "source": "hackernews",
+      "titleEn": "Optimus Gen 3 plays soccer [video]",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "domain": "youtube.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51143406",
+      "source": "hackernews",
+      "titleEn": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "domain": "floodlightnews.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51145835",
+      "source": "hackernews",
+      "titleEn": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "domain": "news.ycombinator.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51138850",
+      "source": "hackernews",
+      "titleEn": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51129195",
+      "source": "hackernews",
+      "titleEn": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "domain": "symbolic.software",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51093131",
+      "source": "hackernews",
+      "titleEn": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "domain": "fredgao.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51090336",
+      "source": "hackernews",
+      "titleEn": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51081074",
+      "source": "hackernews",
+      "titleEn": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "domain": "historians.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51092981",
+      "source": "hackernews",
+      "titleEn": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "domain": "publicdomainreview.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51133791",
+      "source": "hackernews",
+      "titleEn": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "domain": "247wallst.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51090466",
+      "source": "hackernews",
+      "titleEn": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "domain": "lava.security",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51083354",
+      "source": "hackernews",
+      "titleEn": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "domain": "apnews.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51087429",
+      "source": "hackernews",
+      "titleEn": "OpenSSH 10.7",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "domain": "openssh.org",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51093837",
+      "source": "hackernews",
+      "titleEn": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "domain": "de-claude.net",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51093851",
+      "source": "hackernews",
+      "titleEn": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "domain": "github.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51086611",
+      "source": "hackernews",
+      "titleEn": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51079241",
+      "source": "hackernews",
+      "titleEn": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51085572",
+      "source": "hackernews",
+      "titleEn": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "domain": "sciencedaily.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51080837",
+      "source": "hackernews",
+      "titleEn": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "domain": "twitter.com",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51093501",
+      "source": "hackernews",
+      "titleEn": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "domain": "lwn.net",
+      "reaction": 5
+    },
+    {
+      "id": "hn-51146566",
+      "source": "hackernews",
+      "postType": "show",
+      "titleEn": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "domain": "ooopsie.dev",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51092557",
+      "source": "hackernews",
+      "titleEn": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "domain": "github.com",
+      "reaction": 4
+    },
+    {
+      "id": "hn-51151577",
+      "source": "hackernews",
+      "titleEn": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "domain": "blog.archive.org",
+      "reaction": 4
+    }
+  ]
+}
